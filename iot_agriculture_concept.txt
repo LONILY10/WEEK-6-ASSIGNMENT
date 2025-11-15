@@ -1,0 +1,11 @@
+1. Sensors Needed:
+   - Soil Moisture Sensor
+   - Temperature Sensor
+   - Humidity Sensor
+   - Light Intensity Sensor
+
+2. Proposed AI Model:
+   - A Regression Model (e.g., Random Forest Regressor) to predict crop yield based on sensor data.
+
+3. Data Flow Description:
+   Sensors -> Microcontroller -> Cloud/Computer -> AI Model -> Farmer's Phone (Alerts & Predictions)
